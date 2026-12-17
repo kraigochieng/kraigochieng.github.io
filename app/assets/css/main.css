@@ -92,6 +92,27 @@
 	--grain-opacity: 0.05;
 }
 
+/* Seam lines: faint horizontal joints, as the pour marks of raw concrete. The
+   lines sit in the background of a card, under its text. */
+:root {
+	--seam-color: rgb(28 25 23 / 0.07);
+	--seam-spacing: 7rem;
+}
+
+.dark {
+	--seam-color: rgb(255 255 255 / 0.06);
+}
+
+.seam {
+	background-image: repeating-linear-gradient(
+		to bottom,
+		transparent 0,
+		transparent calc(var(--seam-spacing) - 1px),
+		var(--seam-color) calc(var(--seam-spacing) - 1px),
+		var(--seam-color) var(--seam-spacing)
+	);
+}
+
 body::before {
 	content: "";
 	position: fixed;
