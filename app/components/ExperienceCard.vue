@@ -1,6 +1,6 @@
 <template>
 	<article
-		class="grid gap-3 py-8 md:grid-cols-[11rem_1fr] md:gap-10"
+		class="seam grid gap-3 py-8 md:grid-cols-[11rem_1fr] md:gap-10"
 	>
 		<div class="text-xs text-neutral-500 dark:text-neutral-400">
 			<p>

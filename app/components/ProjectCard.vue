@@ -1,7 +1,7 @@
 <template>
 	<UCard
 		:ui="{ body: 'flex-1' }"
-		class="flex flex-col h-full border transition-colors hover:border-neutral-900 dark:hover:border-neutral-300"
+		class="seam flex flex-col h-full border transition-colors hover:border-neutral-900 dark:hover:border-neutral-300"
 		:class="
 			featured
 				? 'border-neutral-900 dark:border-neutral-300'
