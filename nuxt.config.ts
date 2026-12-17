@@ -68,6 +68,11 @@ export default defineNuxtConfig({
 			icons: ["lucide:check"],
 		},
 	},
+	// The prototype page has no link, so the crawler does not find it. List it
+	// here so the build writes it.
+	nitro: {
+		prerender: { routes: ["/prototype"] },
+	},
 	vite: {
 		plugins: [tailwindcss()],
 	},
